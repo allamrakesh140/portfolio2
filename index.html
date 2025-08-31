@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allam Rakesh | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #4f46e5;
+      --background-color: #f9f9f9;
+      --text-color: #111827;
+      --accent-color: #6366f1;
+      --card-bg: #fff;
+      --shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Open Sans', sans-serif;
+    }
+
+    body {
+      background-color:lightgray;
+      color: black;
+      line-height: 2;
+      font-size: 25px;
+      overflow-y: scroll;
+    }
+
+    header {
+      background-color:lightblue;
+      color:black;
+      padding: 3rem 2rem;
+      text-align: left;
+    }
+
+    header h1 {
+      font-size: 3.6rem;
+      font-weight: 800;
+    }
+
+    header p {
+      font-size: 35px;
+      margin-top: 0.5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: flex-start;
+      background-color:lightcyan;
+      padding: 1rem 2rem;
+      box-shadow: 0 4px 10px var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    nav a {
+      color:black;
+
+      text-decoration: none;
+      margin-right: 2rem;
+      font-weight: 600;
+      font-size: 1.4rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color:black;
+    }
+
+    .container {
+      width: 100%;
+      padding: 3rem 2rem;
+    }
+
+    .section {
+      margin-bottom: 4rem;
+      padding-left: 0;
+    }
+
+    .section h2 {
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+      font-size: 55px;
+      font-weight: 700;
+      border-left: 6px solid var(--accent-color);
+      padding-left: 1rem;
+      text-align: left;
+    }
+
+    ul li {
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+    }
+
+    .project {
+      background-color:lightcyan;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px var(--shadow);
+      margin-bottom: 2rem;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    .project h3 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .project p {
+      font-size: 1.4rem;
+      text-align: left;
+    }
+
+    section p, section a {
+      font-size: 1.4rem;
+      text-align: left;
+    }
+
+    footer {
+      background-color: lightblue;
+      color:black;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 1.3rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.6rem;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav a {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Allam Rakesh</h1>
+    <p>Aspiring Full Stack Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>I am a passionate software developer with strong fundamentals in Java, Web Development, and SQL. I enjoy crafting web applications that are user-focused, accessible, and aligned with modern industry practices.</p>
+    </section>
+
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <p><strong>Geethanjali College of Engineering and Technology</strong><br />B.Tech in Electronics and Communication Engineering<br />Hyderabad, Telangana<br />Nov 2021 – June 2025 | CGPA: 6.55</p>
+      <br />
+      <p><strong>SSR Junior College</strong><br />Intermediate - MPC (Maths, Physics, Chemistry)<br />Nirmal, Telangana<br />June 2018 – May 2020 | GPA: 9.0</p>
+      <br />
+      <p><strong>Chanakya High School</strong><br />SSC<br />Nirmal, Telangana<br />2017 – 2018 | CGPA: 9.0</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li>Languages: Java, JavaScript</li>
+        <li>Frontend: HTML5, CSS3, Responsive Design</li>
+        <li>Tools: Git, GitHub, VS Code,Eclipse</li>
+        <li>Database:Oracle SQL</li>
+        <li>Concepts: Object-Oriented Programming</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section" >
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>To-Do List Web App</h3>
+        <ul>
+        <li>Created a responsive,user friendly task management application using HTML,CSS and JavaScript to help users to organize,prioritize
+          and track tasks effectively.</p>
+          <li>Enabled real time updates with JavaScript to reflect changes in the task list without requiring a page reload.</p>
+          <li>Helps users to add and remove daily tasks effectively.</p>
+          </ul>
+      </div>
+      <div class="project">
+        <h3>Smart Adaptive Street Lighting System Utilizing Energy Harvesting by Footsteps </h3>
+        <ul>
+          <li>Designed and developed a Smart Adaptive Street Lighting System powered by energy harvested footsteps,optimizing power
+            usage and enhancing sustainability. </li>
+                    <li>This system is used for smart city infrastucture a nd promaote sustainability for future generations.</li>
+          
+
+          </ul>
+      </div>
+      <div class="project">
+        <h3></h3>
+        <ul>
+          <li>. </li>
+                    <li>.</li>
+          
+
+          </ul>
+      </div>
+      
+    </section>
+    
+    <section id="Certifications" class="section">
+      <h2>Certifications</h2>
+      <ul>
+        <li>Java-HackerRank</li>
+        <li>Oracle SQL-HackerRank</li>
+      </ul>
+    </section>
+    
+
+
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Mobile:+91 7993157139</p>
+      <p>Email: <a href="mailto:allamrakesh140@gmail.com">allamrakesh140@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/allamrakesh140" target="_blank">github.com/allamrakesh140</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/allam-rakesh" target="_blank">linkedin.com/in/allam-rakesh</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Allam Rakesh | Portfolio</p>
+  </footer>
+</body>
+</html>
